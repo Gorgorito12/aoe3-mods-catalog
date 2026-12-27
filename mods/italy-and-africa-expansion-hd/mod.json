@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Gorgorito12/aoe3-mods-catalog/main/schema/mod.schema.json",
+  "id": "italy-and-africa-expansion-hd",
+  "displayName": "Italy and Africa Expansion HD",
+  "subtitle": "2.0 · Italian and African civilizations",
+  "accentColor": "#2e9e78",
+  "author": "Camo90",
+  "maintainers": [
+    "Gorgorito12"
+  ],
+  "officialWebsite": "https://www.moddb.com/mods/italy-and-africa-expansion-hd-for-age-of-empires-iii",
+  "links": [
+    { "type": "moddb", "url": "https://www.moddb.com/mods/italy-and-africa-expansion-hd-for-age-of-empires-iii" }
+  ],
+  "description": {
+    "en": "Expansion for The Asian Dynasties by Camo90. Adds the Papal State, the Padanians, the Swedes, the United States, the Mali Empire, the Ethiopians, the Ashanti and the Zulu, plus two campaign acts, the Zulu wars and the rise of Padania, in place of Blood and Ice. To play the African maps, tick Custom Maps in the match setup. English text. Installs in its own folder with separate saves; requires your own copy of The Asian Dynasties.",
+    "es": "Expansión para The Asian Dynasties, de Camo90. Suma los Estados Pontificios, los padanos, los suecos, los Estados Unidos, Malí, los etíopes, los ashanti y los zulúes, y dos actos de campaña, las guerras zulúes y el auge de Padania, en lugar de Sangre y de Hielo. Para jugar en los mapas africanos, marca Custom Maps al crear la partida. Textos en inglés. Se instala en su propia carpeta con partidas separadas; requiere tu propia copia de The Asian Dynasties."
+  },
+  "sourceRepo": "papillo12/Italy-and-Africa-Expansion-HD",
+  "approvedReleaseTag": "2.0",
+  "userDataFolder": "Italy and Africa Expansion HD",
+  "install": {
+    "type": "IsolatedFolder",
+    "defaultFolder": "C:\\Program Files (x86)\\Italy and Africa Expansion HD",
+    "probeFile": "data\\homecitypadanian.xml.xmb",
+    "marker": "data\\homecitypapalstate.xml.xmb",
+    "executable": "age3y.exe",
+    "arguments": "+noIntroCinematics",
+    "userDataRedirect": true,
+    "userDataPayload": "userdata.zip"
+  },
+  "update": {
+    "mechanism": "GitHubReleases",
+    "github": {
+      "followLatest": true
+    }
+  },
+  "icon": "icon.png",
+  "banner": "banner.jpg",
+  "heroImage": "hero.jpg"
+}
